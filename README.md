@@ -2,9 +2,9 @@
 
 A small Windows autoclicker. Pick a click rate (1 to 100 per second) and a mouse button, then start clicking from the window or with the F6 key.
 
-## Get the exe
+## Download
 
-Open the Actions tab on GitHub, pick the latest successful run, and download the `Autoclicker` artifact. Windows SmartScreen may warn about the exe because it is not signed.
+[Download Autoclicker.exe](https://github.com/Thai2229/autoclicker/releases/latest/download/Autoclicker.exe) and double-click it. Nothing to install. Windows SmartScreen may warn about the exe because it is not signed: click More info, then Run anyway.
 
 ## Run from source
 
