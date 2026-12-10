@@ -2,9 +2,12 @@
 
 A small Windows autoclicker. Pick a click rate (1 to 100 per second) and a mouse button, then start clicking from the window or with the F6 key.
 
-## Download
+## Install
 
-[Download Autoclicker.exe](https://github.com/Thai2229/autoclicker/releases/latest/download/Autoclicker.exe) and double-click it. Nothing to install. Windows SmartScreen may warn about the exe because it is not signed: click More info, then Run anyway.
+1. Click Code, then Download ZIP, on the [repo page](https://github.com/Thai2229/autoclicker) and unzip it somewhere permanent.
+2. Double-click `install.bat`. It needs [Python 3](https://www.python.org/downloads/). It sets up the app, then asks whether to add Autoclicker as a desktop app (Desktop and Start menu shortcuts). Answer Y to get the shortcuts, then use them to launch it any time.
+
+Keep the unzipped folder where it is, because the shortcuts point to it. If Windows SmartScreen warns about `install.bat`, click More info, then Run anyway.
 
 ## Run from source
 
